@@ -1,16 +1,52 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Nawaf-ALGharzan/Nawaf-ALGharzan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Nawaf Al-Gharzan
 
-Here are some ideas to get you started:
+**Information Systems · Artificial Intelligence · Data Science**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Quantum-Inspired Intelligence*
+
+[Portfolio](https://nawaf-algharzan-dun.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nawaf-al-gharzan/)
+
+</div>
+
+---
+
+## About Me
+
+Information Systems graduate with a strong interest in Artificial Intelligence, Data Science, and Quantum Computing.
+
+I enjoy uncovering hidden patterns in data and building intelligent solutions to real-world problems.
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Data Science & Graph Analytics
+- Anomaly Detection
+- Quantum Machine Learning
+- Intelligent Decision Support Systems
+
+## Selected Projects
+
+| Project | Description |
+| :--- | :--- |
+| [HISN](https://github.com/Nawaf-ALGharzan/hisn-fraud-intelligence) | Financial fraud detection using machine learning and graph analytics. |
+| [ZQ-01 — ZARQAA](https://github.com/Nawaf-ALGharzan/zq01-spectrum-intelligence) | Passive spectrum intelligence and anomaly detection. |
+| HQVAE | Hybrid quantum-classical machine learning for network intrusion detection. |
+
+## Technical Toolkit
+
+![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-181818?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+<div align="center">
+
+**Exploring intelligence through data, algorithms, and emerging technologies.**
+
+Saudi Arabia 🇸🇦
+
+</div>
